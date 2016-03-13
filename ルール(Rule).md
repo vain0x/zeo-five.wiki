@@ -5,7 +5,7 @@
 * **名前**(name): カードを区別するための任意の文字列。(Any string to distinct cards.)
 * **HP**: カードの持つ生命力を表す。(Represents vitality of cards.)
 * **SPD**: カードの素早さを表す。(Represents agility of cards.)
-* **ATK**: カードの物理攻撃の威力を表す。(Represents the power of phyrical attack.)
+* **ATK**: カードの物理攻撃の威力を表す。(Represents the power of physical attack.)
 * **ITL**: カードの魔法攻撃の威力を表す。(Represents the power of magical attack.)
 
 カードは以下の制約をすべて満たす必要がある。逆に、制約に従うカードはすべて使用可能である。(Cards must satisfy the following restrictions, vice versa.)
