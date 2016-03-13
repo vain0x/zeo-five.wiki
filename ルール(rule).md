@@ -1,10 +1,11 @@
 ### カード
-**カード**(card) とは、以下の5つの特徴を持つオブジェクトのこと。通常、カード状のもので表現する
+**カード**(card) とは、以下の5つの特徴を持つオブジェクトのこと。通常、カード状のもので表される。
+(Card is an object which has these five characteristics. Usually they are represented by cards.)
 
-* 名前: カードを区別するための任意の文字列。
-* **HP**: カードの持つ生命力を表す。
-* **SPD**: カードの素早さ。
-* **ATK**: カードの物理的な攻撃力。
+* **名前**(name): カードを区別するための任意の文字列。(Any string to distinct cards.)
+* **HP**: カードの持つ生命力を表す。(Represents vitality of the card.)
+* **SPD**: カードの素早さ。(Represents agility of cards.)
+* **ATK**: カードの物理的な攻撃力。(
 * **ITL**: カードの魔法攻撃力。
 
 カードは以下の制約をすべて満たす必要がある。逆に、制約に従うカードはすべて使用可能である。
