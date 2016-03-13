@@ -1,36 +1,37 @@
-### カード
-**カード**(card) とは、以下の5つの特徴を持つオブジェクトのこと。通常、カード状のもので表される。
-(Card is an object which has these five characteristics. Usually they are represented by cards.)
+### カード (Cards)
+**カード** とは、以下の5つの特徴を持つオブジェクトのこと。通常、カード状のもので表される。
+(**Card** is an object which has these five characteristics. Usually they are represented by cards.)
 
 * **名前**(name): カードを区別するための任意の文字列。(Any string to distinct cards.)
-* **HP**: カードの持つ生命力を表す。(Represents vitality of the card.)
-* **SPD**: カードの素早さ。(Represents agility of cards.)
-* **ATK**: カードの物理的な攻撃力。(
-* **ITL**: カードの魔法攻撃力。
+* **HP**: カードの持つ生命力を表す。(Represents vitality of cards.)
+* **SPD**: カードの素早さを表す。(Represents agility of cards.)
+* **ATK**: カードの物理攻撃の威力を表す。(Represents the power of phyrical attack.)
+* **ITL**: カードの魔法攻撃の威力を表す。(Represents the power of magical attack.)
 
-カードは以下の制約をすべて満たす必要がある。逆に、制約に従うカードはすべて使用可能である。
+カードは以下の制約をすべて満たす必要がある。逆に、制約に従うカードはすべて使用可能である。(Cards must satisfy the following restrictions, vice versa.)
 
-* HP, SPD, ATK, ITL がいずれも非負整数であること。特に、 ``HP > 0`` 。
-* HP, SPD, ATK, ITL の合計値がちょうど 200 に等しいこと。
+* HP, SPD, ATK, ITL がいずれも非負整数であること。特に、 ``HP > 0`` 。(HP, SPD, ATK, and ITL are nonnegative integers. Specifically, ``HP > 0``.)
+* HP, SPD, ATK, ITL の合計値がちょうど 200 に等しいこと。(The total of HP, SPD, ATK, and ITL is exactly equal to 200.)
 
-### デッキ
-**デッキ**(deck) とは、5枚のカードからなる束。
+### デッキ (Decks)
+**デッキ** とは、5枚のカードからなる束。(**Deck** is a pile of 5 cards.)
 
-* カードは重複していてもよい。
-* 他のプレイヤーにデッキの内容を公開する必要はない。
+* カードは重複していてもよい。(A deck may contain two or more same cards.)
+* 他のプレイヤーにデッキの内容を公開する必要はない。(Player need not reveal their deck to other players.)
 
-ゲームに参加するプレイヤーは、それぞれ自分のデッキを1つ用意しておくこと。
+ゲームに参加するプレイヤーは、それぞれ自分のデッキを1つ用意しておくこと。(People participating game each need to prepare one deck in advance.)
 
-### ゲームの流れ
+### ゲームの流れ (Flow of game)
 * 両プレイヤーは、それぞれ自分のデッキからカードを1枚、秘密裏に選ぶ。
 * 選ばれた2枚のカードを、同時に公開し、戦場に出す。
 * **戦闘フェイズ** を繰り返し行う。
 
-#### 戦闘フェイズ
-* **攻撃選択**:
-  * 両プレイヤーは、「物理」か「魔法」かを同時に選ぶ。
-  * ただし、戦場に出ているそのプレイヤーのカードが、直前の戦闘フェイズからずっと戦場に出ているなら、そのプレイヤーは直前に選んだ選択肢を選べない。
-    * すなわち、カードが戦場にあり続けるかぎり、物理→魔法→物理→……のように交互に選択する。
+#### 戦闘フェイズ (Combat phase)
+* **攻撃選択** (Attack selection):
+  * 両プレイヤーは、「物理」か「魔法」かを同時に選ぶ。(Each player choose "Physical Attack" or "Magical attack".)
+  * ただし、戦場に出ているそのプレイヤーのカードが、直前の戦闘フェイズからずっと戦場に出ているなら、そのプレイヤーは直前に選んだ選択肢を選べない。(However, player whose card is on the battlefield since the previous combat phase or before can't choose the same alternative as the previous combat phase.)
+    * すなわち、カードが戦場にあり続けるかぎり、物理→魔法→物理→……のように交互に選択する。(In other words, player must select these alternatives in turn for as long as their card is on the battlefield, such as "Physical" -> "Magical" -> "Physical" -> ... .)
+
 * **戦闘**:
   * SPD の高いほうは、その所有者が選択した方法で、他方に **攻撃** を行う。その後、低いほうが高いほうに攻撃を行う。
     * 戦場に出ている2枚のカードの SPD が等しいときは、無作為に選ばれた一方が他方を攻撃し、その後、後者が前者を攻撃する。
