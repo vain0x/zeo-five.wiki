@@ -10,7 +10,7 @@
 
 カードは以下の制約をすべて満たす必要がある。逆に、制約に従うカードはすべて使用可能である。(Cards must satisfy the following restrictions, vice versa.)
 
-* HP, SPD, ATK, ITL がいずれも非負整数であること。特に、 ``HP > 0`` 。(HP, SPD, ATK, and ITL are nonnegative integers. Specifically, ``HP > 0``.)
+* HP, SPD, ATK, ITL がいずれも非負整数であること。特に、 ``HP > 0`` 。(HP, SPD, ATK, and ITL are nonnegative integers. Especially, ``HP > 0``.)
 * HP, SPD, ATK, ITL の合計値がちょうど 200 に等しいこと。(The total of HP, SPD, ATK, and ITL is exactly equal to 200.)
 
 ### デッキ (Decks)
